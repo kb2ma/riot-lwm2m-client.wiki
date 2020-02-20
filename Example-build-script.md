@@ -25,7 +25,6 @@ fi
 
 # Required for bootstrap server
 #BS_PORT=":5685"
-#export SERVER_URI=\\\"coap://[fd00:bbbb::1]${BS_PORT}\\\"
 
 # Allow override for unusual setups
 makefile="Makefile"
